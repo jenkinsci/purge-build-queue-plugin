@@ -30,7 +30,7 @@ THE SOFTWARE.
   <parent>
     <groupId>org.jenkins-ci.plugins</groupId>
     <artifactId>plugin</artifactId>
-    <version>5.17</version>
+    <version>6.2268.v7f93f89e0e95</version>
     <relativePath />
   </parent>
 
@@ -39,7 +39,6 @@ THE SOFTWARE.
   <version>${changelist}</version>
 
   <name>Purge Build Queue Plugin</name>
-  <description>Provides an easy mechanism to purge the build queue.</description>
   <url>https://github.com/jenkinsci/purge-build-queue-plugin/</url>
 
   <licenses>
@@ -65,11 +64,6 @@ THE SOFTWARE.
     <tag>${scmTag}</tag>
   </scm>
 
-  <issueManagement>
-    <system>JIRA</system>
-    <url>https://issues.jenkins.io/issues/?jql=project+%3D+JENKINS+AND+component+%3D+purge-build-queue-plugin</url>
-  </issueManagement>
-
   <ciManagement>
     <system>Jenkins</system>
     <url>https://ci.jenkins.io/job/Plugins/job/purge-build-queue-plugin/</url>
@@ -94,7 +88,7 @@ THE SOFTWARE.
       <dependency>
         <groupId>io.jenkins.tools.bom</groupId>
         <artifactId>bom-${jenkins.baseline}.x</artifactId>
-        <version>4710.v016f0a_07e34d</version>
+        <version>7697.v3f53f37cb_358</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -110,7 +104,7 @@ THE SOFTWARE.
 
   <properties>
     <changelist>999999-SNAPSHOT</changelist>
-    <jenkins.baseline>2.504</jenkins.baseline>
+    <jenkins.baseline>2.568</jenkins.baseline>
     <jenkins.version>${jenkins.baseline}.1</jenkins.version>
   </properties>
 
